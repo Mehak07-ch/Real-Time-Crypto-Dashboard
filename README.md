@@ -36,7 +36,7 @@ This dashboard retrieves **live cryptocurrency market data** directly from the C
 
 The dashboard uses live market data from the CoinGecko Public API.
 
-https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd&include_24hr_change=true
+https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd,inr&include_last_updated_at=true
 
 ## 📊 Dashboard Components
 
